@@ -37,6 +37,24 @@
 
 ---
 
+<a name="sponsors"></a>
+
+## ❤️ Sponsors
+
+> [Become a Codex-X sponsor](https://codex-x.site/community#sponsor)
+
+<table>
+  <tr>
+    <td width="190" align="center" valign="middle">
+      <a href="https://dimosky.com/"><img src="docs/sponsors/dimosky.jpg" width="60" height="40" align="middle" alt="" />&nbsp; <strong>AI 能量小店</strong></a>
+    </td>
+    <td valign="middle">
+      Thanks to <strong>AI 能量小店</strong> for sponsoring Codex-X! The store offers <strong>ChatGPT Plus and Pro</strong> subscriptions and renewals. Invoices are available on request.
+      <br /><a href="https://dimosky.com/item/24">View the ChatGPT Plus monthly top-up</a>
+    </td>
+  </tr>
+</table>
+
 ## What is Codex-X?
 
 When you use Codex Desktop, the CLI, third-party APIs, and multiple prompts together, settings quickly become scattered across different files. Codex-X brings these frequent tasks into one desktop interface, so you can see the current state and complete common actions with a click.

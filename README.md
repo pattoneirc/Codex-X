@@ -37,6 +37,24 @@
 
 ---
 
+<a name="赞助鸣谢"></a>
+
+## ❤️ 赞助鸣谢
+
+> [成为 Codex-X 的赞助商](https://codex-x.site/community#sponsor)
+
+<table>
+  <tr>
+    <td width="190" align="center" valign="middle">
+      <a href="https://dimosky.com/"><img src="docs/sponsors/dimosky.jpg" width="60" height="40" align="middle" alt="" />&nbsp; <strong>AI 能量小店</strong></a>
+    </td>
+    <td valign="middle">
+      感谢 <strong>AI 能量小店</strong> 赞助 Codex-X！小店提供 <strong>ChatGPT Plus 和 Pro</strong> 订阅购买与充值服务，支持开具发票。
+      <br /><a href="https://dimosky.com/item/24">查看 ChatGPT Plus 官方直充月卡</a>
+    </td>
+  </tr>
+</table>
+
 ## Codex-X 是什么？
 
 当你同时使用 Codex 桌面端、CLI、第三方 API、Skills / MCP 和多套提示词时，配置很容易散落在不同文件里。Codex-X 把这些高频操作集中到一个桌面界面中，让当前状态看得见、常用操作点一下就能完成。
